@@ -17,7 +17,7 @@
 
 ## What is MARIS?
 
-Spotting an oil spill from space is only half the problem. **Who caused it?**
+Spotting an oil spill from space is only half the problem. We need to find out the source of the leak. **Who caused it?**
 
 MARIS takes a Sentinel-1 SAR image and goes from **detection to attribution**: it finds the spill, traces it back to a probable source, and ranks the vessels that were nearby.
 
@@ -26,8 +26,6 @@ MARIS takes a Sentinel-1 SAR image and goes from **detection to attribution**: i
 https://github.com/user-attachments/assets/a8c2209f-94bd-47a8-944a-c2441fbb6588
 
 
-
-![Dashboard](docs/images/map.png)
 
 ## Pipeline
 
@@ -86,7 +84,5 @@ Vessel scores are **correlation scores for triage, not proof of responsibility.*
 `Python` · `Flask` · `PyTorch` · `OpenCV` · `Pandas` · `Leaflet.js` · `Google Earth Engine` · `Render` · `Vercel`
 
 ## Team Latte Logic
-
-**Munazza** ([@Nezza983](https://github.com/Nezza983)) · **Arzish** ([@Arzish29](https://github.com/Arzish29)) · **Uswa** ([@Uswafatima111](https://github.com/Uswafatima111)) · *add the rest*
 
 Built for **Smart India Hackathon 2026**.
